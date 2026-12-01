@@ -38,6 +38,7 @@ public final class Shell {
             case "" -> "";                 // ligne vide : rien à afficher
             case "help" -> help();
             case "add" -> add(args);
+            case "open" -> open(args);
             // §4 : ajoutez ici open, clicks, delete et list
             default -> "Erreur : commande inconnue : " + words[0];
         };
@@ -71,6 +72,11 @@ public final class Shell {
         clicks.put(code, 0);
         // 4. La réponse
         return "Lien créé : " + code;
+    }
+
+    private String open(List<String> args) {
+
+        return "";
     }
 
     private static String usage(String syntax) {

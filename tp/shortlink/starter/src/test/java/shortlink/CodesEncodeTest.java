@@ -7,7 +7,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 /** §3 Codes.encode. */
-@Disabled("§3 : supprimez cette ligne quand vous commencez l'exercice")
 class CodesEncodeTest {
 
     @Test

@@ -38,6 +38,11 @@ public final class Urls {
             return false;
         }
 
+        char car = url.charAt(longeur);
+        if( car == '/' || car == '?' || car == '#'){
+            return false;
+        }
+
         for(int i=longeur; i<url.length(); i++){
             char c = url.charAt(i);
             if(Character.isWhitespace(c) || Character.isISOControl(c)){
