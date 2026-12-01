@@ -1,5 +1,7 @@
 package shortlink;
 
+import java.util.Locale;
+
 /** Ce qu'on accepte comme URL longue, et ce qu'on en extrait. */
 public final class Urls {
 
@@ -18,7 +20,32 @@ public final class Urls {
      * </ul>
      */
     public static boolean isValid(String url) {
-        throw new UnsupportedOperationException("§2 : à écrire");
+
+        if(url == null || url.isBlank() || url.length() > MAX_LENGTH) {
+            return false;
+        }
+        int longeur;
+
+        if(url.toLowerCase().startsWith("http://")){
+            longeur = 7;
+        } else if(url.toLowerCase().startsWith("https://")) {
+            longeur = 8;
+        } else {
+            return false;
+        }
+
+        if(url.length() <= longeur){
+            return false;
+        }
+
+        for(int i=longeur; i<url.length(); i++){
+            char c = url.charAt(i);
+            if(Character.isWhitespace(c) || Character.isISOControl(c)){
+                return false;
+            }
+        }
+
+        return true;
     }
 
     /**

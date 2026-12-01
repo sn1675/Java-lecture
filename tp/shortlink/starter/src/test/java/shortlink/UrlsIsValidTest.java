@@ -7,7 +7,6 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /** §2 🔒 Urls.isValid. */
-@Disabled("§2 : supprimez cette ligne quand vous commencez l'exercice")
 class UrlsIsValidTest {
 
     @Test
